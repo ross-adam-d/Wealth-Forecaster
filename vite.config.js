@@ -9,8 +9,8 @@ export default defineConfig({
       registerType: 'autoUpdate',
       includeAssets: ['favicon.ico', 'icon.svg', 'apple-touch-icon-180x180.png'],
       manifest: {
-        name: 'WealthSpan',
-        short_name: 'WealthSpan',
+        name: 'Wealth Forecaster',
+        short_name: 'Wealth Forecaster',
         description: 'Personal wealth projection and retirement planning tool for Australians',
         theme_color: '#0284c7',
         background_color: '#030712',

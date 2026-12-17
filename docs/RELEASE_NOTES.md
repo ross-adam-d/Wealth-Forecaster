@@ -16,6 +16,8 @@ not an internal diff. Date format: `YYYY-MM-DD`.
   (and the home page at wf-landing.vercel.app). Your login and scenarios are
   unchanged.
 
+- **New name** — WealthSpan is now called Wealth Forecaster.
+
 ## 2026-10-24
 
 - **Mortgages now pay off on time** — interest is now worked out month by
