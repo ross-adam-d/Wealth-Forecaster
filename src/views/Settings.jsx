@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react'
 import { supabase } from '../utils/supabase.js'
 
-const API = 'https://www.wealthspan.au/api'
+const API = 'https://wf-landing.vercel.app/api'
 
 export default function Settings({ user }) {
   const [profile, setProfile] = useState(null)
