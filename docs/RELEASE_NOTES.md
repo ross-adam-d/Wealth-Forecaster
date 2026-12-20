@@ -10,6 +10,11 @@ not an internal diff. Date format: `YYYY-MM-DD`.
 
 ---
 
+## 2026-12-20
+
+- **Now free** — Wealth Forecaster no longer has a trial or subscription.
+  Every feature is free to use; just sign in with Google.
+
 ## 2026-12-17
 
 - **New address** — WealthSpan now lives at wealth-forecaster.vercel.app

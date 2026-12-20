@@ -5,9 +5,7 @@ import { useScenario } from './hooks/useScenario.js'
 import { useSimulation } from './hooks/useSimulation.js'
 import { useTheme } from './hooks/useTheme.js'
 import { useLivePrices } from './hooks/useLivePrices.js'
-import { useProfile } from './hooks/useProfile.js'
 import Layout from './components/Layout.jsx'
-import PaywallOverlay from './components/PaywallOverlay.jsx'
 import GapDashboard from './views/GapDashboard.jsx'
 import Projection from './views/Projection.jsx'
 import ImpactAnalyser from './views/ImpactAnalyser.jsx'
@@ -52,8 +50,6 @@ export default function App() {
   const { isLight, toggleTheme } = useTheme()
   useLivePrices(scenarios, updateScenario, activeId)
 
-  const { profile, prices, loading: profileLoading, checkoutLoading, subscribe, subscribeError } = useProfile(user)
-
   if (authLoading) {
     return (
       <div className="min-h-screen flex items-center justify-center bg-gray-950">
@@ -85,26 +81,11 @@ export default function App() {
     recordSnapshotNow,
   }
 
-  const showPaywall = !profileLoading && profile?.access === 'expired'
-
   return (
     <>
-      {showPaywall && (
-        <PaywallOverlay
-          prices={prices}
-          onSubscribe={subscribe}
-          checkoutLoading={checkoutLoading}
-          onSignOut={() => supabase.auth.signOut()}
-        />
-      )}
       <Layout
         {...sharedProps}
         snapshots={snapshots}
-        trialProfile={profile}
-        trialPrices={prices}
-        onSubscribe={subscribe}
-        trialCheckoutLoading={checkoutLoading}
-        trialSubscribeError={subscribeError}
       >
         <Routes>
           <Route path="/" element={<Navigate to="/actuals" replace />} />
