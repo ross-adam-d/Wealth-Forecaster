@@ -30,11 +30,6 @@ export default function Login() {
           Continue with Google
         </button>
       </div>
-
-      <p className="text-xs text-gray-600 max-w-sm text-center">
-        This tool is for educational modelling only and does not constitute financial advice.
-        Consult a licensed financial adviser before making any financial decisions.
-      </p>
     </div>
   )
 }

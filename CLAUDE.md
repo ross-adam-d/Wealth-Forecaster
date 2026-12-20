@@ -159,7 +159,7 @@ Never display raw numbers without formatting in the UI.
 
 ## Regulatory Requirements
 
-- The ASIC disclaimer in `Layout.jsx` footer must never be removed or modified without legal review.
+- Dec 2026: the app is a free, private tool shared with friends and family (no business, no payments). The owner removed the ASIC disclaimer footer and login disclaimer deliberately — do not re-add them unless asked. If it ever goes commercial again, restore a disclaimer and get legal review.
 - No fund, product, or platform names anywhere in the UI.
 - All projected values are illustrative — label anything beyond age 100 as "Illustrative".
 - Assumptions panel must always be accessible from any view.
